@@ -9,7 +9,7 @@
 <style>
 /* VOICE: warm, giddy, family welcome. IDEA: a lit-up Belgian street of stepped-gable houses on Christmas night, waiting for one guest.
    PICTURE: snowy gable rooftops with glowing windows under the big countdown. COLOUR: berry red night, snow white, candle gold.
-   TYPE: Fredoka for rounded festive headings, Nunito body. LAYOUT: hero scene + countdown, then plans, then packing checklist. */
+   TYPE: Fredoka for rounded festive headings, Nunito body. LAYOUT: hero scene + countdown, then packing checklist. */
 :root{color-scheme:light dark;--bg:light-dark(#fbf7f2,#2a0a12);--ink:light-dark(#3a0d17,#fff6ef);--red:#8f1730;--deep:#5c0c1e;--gold:#ffc94a;--soft:light-dark(#f1e6dc,#3d1220);--line:light-dark(#e3d3c6,#5a2130);--muted:light-dark(#7a4a52,#e9c9cc)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
@@ -24,7 +24,6 @@ h1,h2,h3{font-family:Fredoka,Nunito,sans-serif;line-height:1.05;text-wrap:balanc
 <style>
 .hero{position:relative;background:linear-gradient(180deg,#3b0716 0%,var(--red) 70%,#a82540 100%);color:#fff6ef;overflow:hidden;padding-bottom:0}
 .hero .wrap{position:relative;z-index:2;text-align:center}
-.hello{font-family:Fredoka;font-weight:500;font-size:17px;color:var(--gold);margin:0 0 10px}
 .hero h1{font-size:clamp(32px,6vw,52px);font-weight:700}
 .sub{max-width:560px;margin:14px auto 0;font-size:17px;color:#ffe3e6}
 .clock{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(8px,2vw,18px);max-width:620px;margin:30px auto 0}
@@ -63,162 +62,6 @@ h1,h2,h3{font-family:Fredoka,Nunito,sans-serif;line-height:1.05;text-wrap:balanc
     <rect y="238" width="1200" height="22" fill="#fff6ef"/>
     <path d="M0 240 Q150 228 300 238 T600 236 T900 240 T1200 234 V260 H0Z" fill="#ffffff"/>
   </svg>
-</section>
-
-<style>
-.adv{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:18px;margin-top:26px}
-.card{background:var(--soft);border-radius:22px;overflow:hidden;display:flex;flex-direction:column}
-.card svg.pic{display:block;width:100%;height:auto;aspect-ratio:16/9}
-.card .tx{padding:16px 18px 20px}
-.card h3{font-size:21px;font-weight:600;margin-bottom:6px}
-.card p{margin:0;color:var(--muted)}
-.card.wide{grid-column:1/-1}@media(min-width:700px){.card.wide{flex-direction:row;align-items:center}.card.wide svg.pic{width:50%}}
-.tag{display:inline-block;font:600 13px Nunito;color:var(--red);background:light-dark(#fbe3e7,#f5d3d9);border-radius:99px;padding:2px 10px;margin-bottom:8px}
-h2{font-size:clamp(28px,4vw,40px);font-weight:600}
-.lead{margin:8px 0 0;color:var(--muted);max-width:60ch}
-</style>
-<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
-<linearGradient id="sky" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#141a3c"/><stop offset="1" stop-color="#4b2a5e"/></linearGradient>
-<linearGradient id="dusk" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#2c2f5e"/><stop offset=".7" stop-color="#c0607a"/><stop offset="1" stop-color="#f3a77a"/></linearGradient>
-<linearGradient id="day" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#9fc6e4"/><stop offset="1" stop-color="#e7f1f7"/></linearGradient>
-<radialGradient id="sph" cx=".35" cy=".35"><stop offset="0" stop-color="#ffffff"/><stop offset=".5" stop-color="#c9d1dc"/><stop offset="1" stop-color="#6c7788"/></radialGradient>
-<linearGradient id="ale" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#f2a93a"/><stop offset="1" stop-color="#a8531a"/></linearGradient>
-<linearGradient id="warm" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#5a1424"/><stop offset="1" stop-color="#8f1730"/></linearGradient>
-<g id="star"><circle r="1.4" fill="#fff"/></g>
-</defs></svg>
-<section class="band" aria-labelledby="adv">
-  <div class="wrap">
-    <h2 id="adv">Couz, here's what's waiting for you</h2>
-    <p class="lead">Two weeks, a lot of ground to cover, and your cousin as the tour guide. Wear comfy shoes.</p>
-    <div class="adv">
-
-      <article class="card">
-        <svg class="pic" viewBox="0 0 320 180" aria-hidden="true"><rect width="320" height="180" fill="url(#warm)"/>
-          <rect x="30" y="40" width="70" height="100" rx="6" fill="#3a0d17"/><path d="M45 140V95l20-30 20 30v45Z" fill="#2f7a4a"/><circle cx="65" cy="62" r="5" fill="#ffc94a"/><g fill="#ffc94a"><circle cx="58" cy="100" r="3"/><circle cx="74" cy="112" r="3"/><circle cx="60" cy="126" r="3"/></g>
-          <rect x="110" y="120" width="190" height="10" rx="3" fill="#f6e7d8"/><rect x="120" y="130" width="8" height="40" fill="#3a0d17"/><rect x="282" y="130" width="8" height="40" fill="#3a0d17"/>
-          <ellipse cx="205" cy="112" rx="34" ry="12" fill="#c46a2c"/><ellipse cx="205" cy="106" rx="26" ry="10" fill="#e08a3a"/><g fill="#ffc94a"><rect x="135" y="96" width="6" height="22" rx="2"/><rect x="268" y="96" width="6" height="22" rx="2"/></g><g fill="#ffe08a"><ellipse cx="138" cy="92" rx="3" ry="6"/><ellipse cx="271" cy="92" rx="3" ry="6"/></g>
-          <circle cx="160" cy="116" r="7" fill="#fff"/><circle cx="252" cy="116" r="7" fill="#fff"/></svg>
-        <div class="tx"><span class="tag">25 December</span><h3>Christmas at home</h3><p>A big dinner, too much food, the boys bouncing off the walls, and a seat at the table already saved for you.</p></div>
-      </article>
-
-      <article class="card">
-        <svg class="pic" viewBox="0 0 320 180" aria-hidden="true"><rect width="320" height="180" fill="url(#sky)"/>
-          <use href="#star" x="30" y="20"/><use href="#star" x="80" y="40"/><use href="#star" x="270" y="24"/><use href="#star" x="296" y="60"/><use href="#star" x="240" y="14"/>
-          <g stroke="#aab3c0" stroke-width="5" stroke-linecap="round"><path d="M160 26V146M108 56 212 116M212 56 108 116M108 56H212M108 116H212M108 56V116M212 56V116M160 26 108 56M160 26 212 56M160 146 108 116M160 146 212 116"/><path d="M108 116 92 172M212 116 228 172M160 146V172" stroke="#8892a1"/></g>
-          <g fill="url(#sph)"><circle cx="160" cy="26" r="13"/><circle cx="108" cy="56" r="13"/><circle cx="212" cy="56" r="13"/><circle cx="160" cy="86" r="13"/><circle cx="108" cy="116" r="13"/><circle cx="212" cy="116" r="13"/><circle cx="160" cy="146" r="13"/></g>
-          <rect y="168" width="320" height="12" fill="#eef2f6"/></svg>
-        <div class="tx"><span class="tag">Brussels</span><h3>The Atomium</h3><p>A giant iron crystal built for the 1958 World Expo. Yes, you can go inside the balls. Yes, it's as weird as it sounds.</p></div>
-      </article>
-
-      <article class="card">
-        <svg class="pic" viewBox="0 0 320 180" aria-hidden="true"><rect width="320" height="180" fill="#d9c7a8"/>
-          <g stroke="#c4ae8b" stroke-width="2"><path d="M0 30h320M0 60h320M0 90h320M0 120h320M0 150h320"/></g>
-          <path d="M120 180V60a40 40 0 0 1 80 0v120Z" fill="#7d6a52"/><rect x="130" y="128" width="60" height="52" fill="#5e4e3c"/><rect x="124" y="122" width="72" height="10" rx="2" fill="#6d5a45"/>
-          <g fill="#4a3b2c"><circle cx="160" cy="76" r="9"/><rect x="152" y="84" width="16" height="22" rx="7"/><rect x="153" y="104" width="6" height="18" rx="3"/><rect x="161" y="104" width="6" height="18" rx="3"/><path d="M168 88l10 6-2 3-10-5Z"/></g>
-          <path d="M150 72l10-18 12 16Z" fill="#d6263f"/><rect x="148" y="68" width="24" height="6" rx="3" fill="#fff"/><circle cx="172" cy="54" r="4" fill="#fff"/>
-          <path d="M166 104q26 0 34 24" stroke="#7fc4ea" stroke-width="2.5" fill="none" stroke-linecap="round"/></svg>
-        <div class="tx"><span class="tag">Brussels</span><h3>Manneken Pis</h3><p>Brussels' most famous resident is about 55 cm tall and owns more outfits than all of us combined. We'll see what he's wearing for you.</p></div>
-      </article>
-
-      <article class="card">
-        <svg class="pic" viewBox="0 0 320 180" aria-hidden="true"><rect width="320" height="180" fill="url(#sky)"/>
-          <path d="M0 30q80 30 160 0t160 0" stroke="#3a3a55" fill="none"/><g fill="#ffc94a"><circle cx="20" cy="36" r="3"/><circle cx="50" cy="42" r="3"/><circle cx="80" cy="45" r="3"/><circle cx="110" cy="42" r="3"/><circle cx="140" cy="35" r="3"/><circle cx="180" cy="35" r="3"/><circle cx="210" cy="42" r="3"/><circle cx="240" cy="45" r="3"/><circle cx="270" cy="42" r="3"/><circle cx="300" cy="36" r="3"/></g>
-          <path d="M160 52l26 44h-12l18 30h-64l18-30h-12Z" fill="#2f7a4a"/><circle cx="160" cy="52" r="5" fill="#ffc94a"/>
-          <g><rect x="20" y="104" width="90" height="56" fill="#8a5a34"/><path d="M12 108l53-30 53 30Z" fill="#fff"/><rect x="30" y="118" width="70" height="22" fill="#ffd77a"/></g>
-          <g><rect x="210" y="104" width="90" height="56" fill="#7a4a2a"/><path d="M202 108l53-30 53 30Z" fill="#fff"/><rect x="220" y="118" width="70" height="22" fill="#ffd77a"/></g>
-          <rect y="160" width="320" height="20" fill="#eef2f6"/><g fill="#3a0d17"><circle cx="135" cy="150" r="6"/><rect x="130" y="155" width="10" height="10" rx="3"/><circle cx="185" cy="150" r="6"/><rect x="180" y="155" width="10" height="10" rx="3"/></g></svg>
-        <div class="tx"><span class="tag">Everywhere</span><h3>Christmas markets</h3><p>Fairy lights, wooden chalets, hot chocolate or mulled wine, and the smell of waffles following you around.</p></div>
-      </article>
-
-      <article class="card">
-        <svg class="pic" viewBox="0 0 320 180" aria-hidden="true"><rect width="320" height="180" fill="url(#dusk)"/>
-          <path d="M70 120V40h28v80Z" fill="#5a2a24"/><path d="M74 40V18h20v22Z" fill="#6a332b"/><path d="M78 18l6-12 6 12Z" fill="#6a332b"/><rect x="78" y="56" width="12" height="16" rx="6" fill="#ffd77a"/>
-          <g><path d="M110 120V80h10v-8h8v-8h8v8h8v8h10v40Z" fill="#7a2c2c"/><path d="M160 120V86h8v-8h8v-8h8v8h8v8h8v34Z" fill="#a0522d"/><path d="M206 120V76h10v-8h10v-8h10v8h10v8h10v44Z" fill="#6b3a2a"/><path d="M262 120V88h10v-8h20v8h10v32Z" fill="#8a3d33"/><path d="M0 120V92h14v-8h12v8h14v28Z" fill="#6b3a2a"/></g>
-          <g fill="#ffd77a"><rect x="120" y="92" width="7" height="10"/><rect x="138" y="92" width="7" height="10"/><rect x="170" y="94" width="7" height="10"/><rect x="186" y="94" width="7" height="10"/><rect x="220" y="86" width="7" height="10"/><rect x="238" y="86" width="7" height="10"/><rect x="276" y="96" width="7" height="10"/></g>
-          <rect y="120" width="320" height="60" fill="#2c3a5e"/><g opacity=".35"><path d="M70 120v60h28v-60M110 120v34h44v-34M206 120v38h50v-38" fill="#ffd77a"/></g>
-          <path d="M210 150q10-10 18-2q4-8 10 0" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/></svg>
-        <div class="tx"><span class="tag">Day trip</span><h3>Bruges</h3><p>Canals, swans, stepped-gable houses and the old belfry. It looks so much like a postcard it's honestly a bit suspicious.</p></div>
-      </article>
-
-      <article class="card">
-        <svg class="pic" viewBox="0 0 320 180" aria-hidden="true"><rect width="320" height="180" fill="url(#sky)"/>
-          <use href="#star" x="40" y="22"/><use href="#star" x="300" y="30"/><use href="#star" x="160" y="14"/>
-          <g fill="#2a1530"><path d="M50 130V70h14l6-22 6 22h14v60Z"/><path d="M130 130V50h10l10-30 10 30h10v80Z"/><path d="M210 130V60h40v70Z"/><path d="M216 60V48h28v12Z"/></g>
-          <g fill="#4a2a3a"><path d="M0 130V100h8v-8h8v8h8v-8h8v8h8v-8h8v8h8v30Z"/><path d="M262 130V96h8v-8h8v8h8v-8h8v8h8v-8h8v8h12v34Z"/></g>
-          <g fill="#ffc94a"><rect x="64" y="90" width="6" height="12" rx="3"/><rect x="146" y="72" width="8" height="14" rx="4"/><rect x="226" y="84" width="8" height="12" rx="4"/><rect x="290" y="108" width="6" height="8"/></g>
-          <rect y="130" width="320" height="50" fill="#1d2a4a"/><path d="M0 146h320M0 160h320" stroke="#ffc94a" stroke-opacity=".3" stroke-dasharray="20 14"/></svg>
-        <div class="tx"><span class="tag">Day trip</span><h3>Ghent</h3><p>Three medieval towers in a row, a real castle in the middle of town, and the river lit up at night. Bruges' cooler sibling.</p></div>
-      </article>
-
-      <article class="card">
-        <svg class="pic" viewBox="0 0 320 180" aria-hidden="true"><rect width="320" height="180" fill="url(#day)"/>
-          <rect y="128" width="320" height="52" fill="#f4f7fa"/><rect y="146" width="320" height="10" fill="#7fa6c8"/>
-          <path d="M150 128l8-62h22l8 62Z" fill="#5b3a2a"/><path d="M152 70l17-14 17 14Z" fill="#3a2a22"/><rect x="164" y="104" width="10" height="24" fill="#2a1a12"/>
-          <g transform="translate(169 62) rotate(20)" fill="#f4ede0" stroke="#5b3a2a" stroke-width="2"><rect x="-4" y="-62" width="8" height="58"/><rect x="-4" y="4" width="8" height="58"/><rect x="4" y="-4" width="58" height="8"/><rect x="-62" y="-4" width="58" height="8"/></g><circle cx="169" cy="62" r="5" fill="#3a2a22"/>
-          <g stroke="#2a2a2a" stroke-width="2.5" fill="none"><circle cx="58" cy="136" r="10"/><circle cx="88" cy="136" r="10"/><path d="M58 136l12-16h14l4 16M70 120l-4-6M84 120l2-6h6"/></g>
-          <g stroke="#d6263f" stroke-width="2.5" fill="none"><circle cx="240" cy="136" r="10"/><circle cx="270" cy="136" r="10"/><path d="M240 136l12-16h14l4 16M252 120l-4-6M266 120l2-6h6"/></g></svg>
-        <div class="tx"><span class="tag">Road trip</span><h3>The Netherlands</h3><p>Windmills, canals and more bicycles than people. Just across the border, so we can be there and back in a day.</p></div>
-      </article>
-
-      <article class="card">
-        <svg class="pic" viewBox="0 0 320 180" aria-hidden="true"><rect width="320" height="180" fill="url(#sky)"/>
-          <g fill="#2a1530"><path d="M120 140V70l10-50 10 50v70Z"/><path d="M180 140V70l10-50 10 50v70Z"/><rect x="138" y="80" width="44" height="60"/></g>
-          <g><rect x="10" y="90" width="80" height="70" fill="#f1e6d0"/><path d="M4 92l46-34 46 34Z" fill="#8f1730"/><g stroke="#4a2a1a" stroke-width="4"><path d="M10 90h80M10 125h80M10 160h80M10 90v70M50 90v70M90 90v70M10 90l40 35M50 90 10 125M50 90l40 35M90 90 50 125"/></g></g>
-          <g><rect x="230" y="96" width="80" height="64" fill="#f1e6d0"/><path d="M224 98l46-32 46 32Z" fill="#5c0c1e"/><g stroke="#4a2a1a" stroke-width="4"><path d="M230 96h80M230 128h80M230 160h80M230 96v64M270 96v64M310 96v64M230 128l40 32M270 128l-40 32M270 128l40 32M310 128l-40 32"/></g></g>
-          <g fill="#ffc94a"><circle cx="110" cy="150" r="3"/><circle cx="210" cy="150" r="3"/><circle cx="160" cy="120" r="4"/></g><rect y="160" width="320" height="20" fill="#eef2f6"/></svg>
-        <div class="tx"><span class="tag">Road trip</span><h3>Germany</h3><p>Huge German Christmas markets, half-timbered houses, giant cathedrals and bratwurst. Also just over the border.</p></div>
-      </article>
-
-      <article class="card">
-        <svg class="pic" viewBox="0 0 320 180" aria-hidden="true"><rect width="320" height="180" fill="url(#warm)"/>
-          <rect x="20" y="140" width="280" height="40" fill="#6b3a22"/><rect x="60" y="88" width="200" height="40" rx="10" fill="#2a2a2a"/><rect x="70" y="80" width="180" height="10" rx="4" fill="#3d3d3d"/>
-          <g fill="#3d3d3d"><path d="M80 128l-8 18h40l-4-18Z"/><path d="M200 128l-4 18h40l-8-18Z"/></g>
-          <path d="M74 146q6-8 18-8t18 8q-2 8-10 6-4 10-8 0-10 4-18-6Z" fill="#ffd54a"/><path d="M198 146q6-8 18-8t18 8q-2 8-10 6-4 10-8 0-10 4-18-6Z" fill="#ffd54a"/>
-          <g fill="#d9a85a"><ellipse cx="140" cy="76" rx="12" ry="9"/><ellipse cx="164" cy="72" rx="11" ry="8"/><ellipse cx="184" cy="76" rx="10" ry="8"/></g>
-          <g stroke="#fff" stroke-opacity=".5" stroke-width="3" fill="none" stroke-linecap="round"><path d="M110 60q-6-10 0-20t0-20"/><path d="M210 60q-6-10 0-20t0-20"/></g></svg>
-        <div class="tx"><span class="tag">A cosy night in</span><h3>Raclette night</h3><p>Melted cheese poured over potatoes while it's freezing outside. The boys will fight you for the last pan. Don't let them win.</p></div>
-      </article>
-
-      <article class="card">
-        <svg class="pic" viewBox="0 0 320 180" aria-hidden="true"><rect width="320" height="180" fill="#2a1a14"/>
-          <rect y="140" width="320" height="40" fill="#6b3a22"/>
-          <g><path d="M90 50h60q2 40-30 54-32-14-30-54Z" fill="url(#ale)"/><path d="M88 50q2-14 32-14t32 14q-2 8-32 8t-32-8Z" fill="#fff7e6"/><rect x="117" y="104" width="6" height="26" fill="#d8dde3"/><ellipse cx="120" cy="134" rx="20" ry="6" fill="#d8dde3"/></g>
-          <g><path d="M180 60h56q4 40-28 50-32-10-28-50Z" fill="#5a2a14"/><path d="M178 60q2-12 30-12t30 12q-2 8-30 8t-30-8Z" fill="#f3e1c4"/><rect x="205" y="110" width="6" height="20" fill="#d8dde3"/><ellipse cx="208" cy="134" rx="18" ry="6" fill="#d8dde3"/></g>
-          <g fill="#fff" opacity=".7"><circle cx="110" cy="80" r="1.6"/><circle cx="124" cy="70" r="1.4"/><circle cx="130" cy="88" r="1.6"/><circle cx="200" cy="90" r="1.4"/></g></svg>
-        <div class="tx"><span class="tag">Cheers</span><h3>Belgian beer</h3><p>Belgian beer culture is on UNESCO's heritage list, so tasting it counts as a cultural activity. Each one comes in its own special glass.</p></div>
-      </article>
-
-      <article class="card">
-        <svg class="pic" viewBox="0 0 320 180" aria-hidden="true"><rect width="320" height="180" fill="#f3e6d6"/>
-          <g transform="translate(60 40) rotate(-8)"><rect width="100" height="80" rx="8" fill="#e8b35a"/><g stroke="#c98a2e" stroke-width="4"><path d="M0 20h100M0 40h100M0 60h100M25 0v80M50 0v80M75 0v80"/></g><path d="M10 -6q20 10 40 0t40 0" stroke="#fff" stroke-width="6" fill="none" stroke-linecap="round"/></g>
-          <g><path d="M210 70h50l-12 90h-26Z" fill="#d6263f"/><g fill="#f5c54a"><rect x="214" y="40" width="7" height="40" rx="3" transform="rotate(-8 217 60)"/><rect x="226" y="34" width="7" height="44" rx="3"/><rect x="238" y="38" width="7" height="42" rx="3" transform="rotate(6 241 60)"/><rect x="249" y="44" width="7" height="36" rx="3" transform="rotate(12 252 60)"/></g><path d="M222 72q14 -10 28 0" fill="#fff"/></g>
-          <g><rect x="120" y="136" width="60" height="30" rx="4" fill="#4a2414"/><path d="M130 136v30M150 136v30M170 136v30" stroke="#2e160c" stroke-width="2"/></g></svg>
-        <div class="tx"><span class="tag">Eat everything</span><h3>Waffles, frites and chocolate</h3><p>Frites come with mayo here, and we will not be taking questions. Bring an appetite and stretchy trousers.</p></div>
-      </article>
-
-      <article class="card">
-        <svg class="pic" viewBox="0 0 320 180" aria-hidden="true"><rect width="320" height="180" fill="#bcd3e6"/>
-          <g fill="#fff"><circle cx="30" cy="20" r="3"/><circle cx="90" cy="50" r="2.5"/><circle cx="60" cy="90" r="3"/><circle cx="270" cy="30" r="3"/><circle cx="300" cy="80" r="2.5"/><circle cx="240" cy="70" r="2"/><circle cx="20" cy="130" r="2.5"/></g>
-          <path d="M0 150q80-20 160-4t160-6v40H0Z" fill="#fff"/>
-          <circle cx="160" cy="128" r="30" fill="#fff" stroke="#dbe6ef" stroke-width="2"/><circle cx="160" cy="80" r="22" fill="#fff" stroke="#dbe6ef" stroke-width="2"/>
-          <rect x="140" y="50" width="40" height="8" fill="#2a2a2a"/><rect x="146" y="28" width="28" height="24" fill="#2a2a2a"/>
-          <path d="M140 96q20 10 40 0v8q-20 10-40 0Z" fill="#d6263f"/><path d="M172 100l6 26h-9l-4-24Z" fill="#d6263f"/>
-          <g fill="#2a2a2a"><circle cx="152" cy="76" r="2.5"/><circle cx="168" cy="76" r="2.5"/><circle cx="160" cy="118" r="2.5"/><circle cx="160" cy="132" r="2.5"/></g><path d="M160 82l12 4-12 2Z" fill="#f08a2a"/></svg>
-        <div class="tx"><span class="tag">Fair warning</span><h3>Cold, maybe snow</h3><p>Expect grey, damp and around freezing. If we're lucky we get snow, and the boys have already planned a snowball ambush.</p></div>
-      </article>
-
-      <article class="card wide">
-        <svg class="pic" viewBox="0 0 320 180" aria-hidden="true"><rect width="320" height="180" fill="url(#sky)"/>
-          <g stroke="#ffc94a" stroke-width="3" stroke-linecap="round"><path d="M90 60v-24M90 60v24M90 60h-24M90 60h24M90 60l-17-17M90 60l17 17M90 60l17-17M90 60l-17 17"/></g>
-          <g stroke="#ff6b85" stroke-width="3" stroke-linecap="round"><path d="M230 50v-20M230 50v20M230 50h-20M230 50h20M230 50l-14-14M230 50l14 14M230 50l14-14M230 50l-14 14"/></g>
-          <g stroke="#9fd3ff" stroke-width="2.5" stroke-linecap="round"><path d="M160 90v-14M160 90v14M160 90h-14M160 90h14M160 90l-10-10M160 90l10 10M160 90l10-10M160 90l-10 10"/></g>
-          <path d="M0 150V120h30v-10h20v10h40v-16h30v16h40v-8h30v8h40v-20h30v20h60v30Z" fill="#14081a"/>
-          <text x="160" y="172" text-anchor="middle" font-family="Fredoka" font-weight="600" font-size="20" fill="#fff">2027</text></svg>
-        <div class="tx"><span class="tag">31 December</span><h3>New Year's Eve</h3><p>Counting down to 2027 together, with fireworks, music and a toast at midnight. The boys swear they'll stay awake this year.</p></div>
-      </article>
-
-    </div>
-  </div>
 </section>
 
 <style>
@@ -282,17 +125,18 @@ h2{font-size:clamp(28px,4vw,40px);font-weight:600}
 
 <script>
 {
-const ARRIVE=Date.UTC(2026,11,24,23,0,0); // 25 Dec 2026, 00:00 Belgian time
-const NEWYEAR=Date.UTC(2026,11,31,23,0,0); // 1 Jan 2027, 00:00 Belgian time
-const name='';
+const XMAS=Date.UTC(2026,11,24,23,0,0);    // 25 Dec 2026, 00:00 Belgian time (arrival day)
+const DAY_AFTER=Date.UTC(2026,11,25,23,0,0); // 26 Dec 2026, 00:00 Belgian time
+const NEWYEAR=Date.UTC(2026,11,31,23,0,0);   // 1 Jan 2027, 00:00 Belgian time
 const $=id=>document.getElementById(id);
 
 const pad=n=>String(n).padStart(2,'0');
 function tick(){
   const now=Date.now();
-  let target=ARRIVE;
-  if(now>=ARRIVE&&now<NEWYEAR){target=NEWYEAR;$('t').textContent="You're here! Merry Christmas!";$('sub').textContent='Now counting down to New Year’s Eve together.';$('when').textContent='Until midnight, 1 January 2027';}
-  else if(now>=NEWYEAR){$('t').textContent='Happy New Year!';$('sub').textContent='So glad we got to start 2027 together.';$('when').textContent='';['d','h','m','s'].forEach(k=>$(k).textContent='00');return;}
+  let target=XMAS;
+  if(now>=NEWYEAR){$('t').textContent='Happy New Year!';$('sub').textContent='So glad we got to start 2027 together.';$('when').textContent='';['d','h','m','s'].forEach(k=>$(k).textContent='00');return;}
+  if(now>=DAY_AFTER){target=NEWYEAR;$('t').textContent="You're here, Couz!";$('sub').textContent='Now counting down to New Year’s Eve together.';$('when').textContent='Until midnight, 1 January 2027';}
+  else if(now>=XMAS){target=NEWYEAR;$('t').textContent='Merry Christmas, Couz! Today is the day';$('sub').textContent='Enjoy Christmas morning in France, then it’s on to Belgium. We’ll be waiting.';$('when').textContent='Next stop: midnight, 1 January 2027';}
   const diff=Math.max(0,target-now);
   $('d').textContent=Math.floor(diff/864e5);
   $('h').textContent=pad(Math.floor(diff/36e5)%24);
